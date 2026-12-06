@@ -1,0 +1,54 @@
+{
+  "username": "praviiiAI",
+  "name": "Praveen K",
+  "full_name": "Praveen Kathiresan",
+  "roles": ["AI & Data Science Student", "Aspiring AI Engineer", "Machine Learning Enthusiast", "Generative AI Explorer"],
+  "location": "Coimbatore, Tamil Nadu, India",
+  "college": "Sri Ramakrishna Institute of Technology",
+  "degree": "B.Tech AI & Data Science",
+  "years": "2025\u20132029",
+  "learning": "LLM internals + ML algorithms from scratch",
+  "status": "open to internships",
+  "joined_fallback": "2025-01-01",
+  "rings": [
+    {"title": "languages & data", "color": "#FF8A3D", "tools": ["python","cplusplus","c","numpy","pandas","scikitlearn","scipy","plotly","jupyter","mysql","googlesheets","streamlit"]},
+    {"title": "tools & platforms", "color": "#FFD45C", "tools": ["git","github","docker","linux","googlecolab","postman","flask","fastapi","notion","html5","postgresql","markdown"]},
+    {"title": "exploring \u00b7 ai", "color": "#8FD694", "tools": ["pytorch","tensorflow","keras","huggingface","langchain","claude","ollama","opencv","nvidia","googlegemini","mongodb","kaggle"]}
+  ],
+  "projects": [
+    {"name": "VeriDoc 2.0", "repo": "VERIDOC", "url": "https://github.com/praviiiAI/VERIDOC", "status": "Public",
+     "desc": "AI document verification for Aadhaar, PAN and passports using OCR, Verhoeff checksums and Error Level Analysis. SIH 2026 team project.",
+     "lang": "Python", "lang_color": "#3572A5", "icons": ["python"], "chips": ["OCR", "ELA"]},
+    {"name": "StockPulse", "repo": "SIMS", "url": "https://github.com/praviiiAI/SIMS", "status": "Public",
+     "desc": "Smart inventory system for grocery stores with stock management, low-stock alerts and demand prediction. IBM academic project.",
+     "lang": "Python", "lang_color": "#3572A5", "icons": ["docker"], "chips": ["Compose"]},
+    {"name": "LLM from Scratch", "repo": null, "url": "https://github.com/praviiiAI", "status": "In progress",
+     "desc": "Exploring the internal architecture of large language models and rebuilding the core mechanisms from the fundamentals.",
+     "lang": "Python", "lang_color": "#3572A5", "icons": ["python", "pytorch"], "chips": []},
+    {"name": "Custom ML Library", "repo": null, "url": "https://github.com/praviiiAI", "status": "In progress",
+     "desc": "Machine learning algorithms implemented from scratch and compared against scikit-learn to learn the math underneath.",
+     "lang": "Python", "lang_color": "#3572A5", "icons": ["python", "numpy", "scikitlearn"], "chips": []}
+  ],
+  "platforms": [
+    {"name": "LeetCode", "slug": "leetcode", "handle": null, "solved": null, "label": "problems solved", "url": "https://leetcode.com"},
+    {"name": "CodeChef", "slug": "codechef", "handle": null, "solved": null, "label": "problems solved", "url": "https://www.codechef.com"},
+    {"name": "GeeksforGeeks", "slug": "geeksforgeeks", "handle": null, "solved": null, "label": "problems solved", "url": "https://www.geeksforgeeks.org"},
+    {"name": "HackerRank", "slug": "hackerrank", "handle": null, "solved": null, "label": "stars / badges", "url": "https://www.hackerrank.com"}
+  ],
+  "links": [
+    {"name": "Email", "slug": "gmail", "url": "mailto:tgbpraveen@gmail.com", "color": "#FF8A3D"},
+    {"name": "LinkedIn", "slug": "linkedin", "url": "https://www.linkedin.com/in/praveenkathiresan-050689388", "color": "#FFD45C"},
+    {"name": "GitHub", "slug": "github", "url": "https://github.com/praviiiAI", "color": "#8FD694"},
+    {"name": "LeetCode", "slug": "leetcode", "url": "https://leetcode.com", "color": "#FF9EB1"},
+    {"name": "CodeChef", "slug": "codechef", "url": "https://www.codechef.com", "color": "#FF8A3D"},
+    {"name": "GeeksforGeeks", "slug": "geeksforgeeks", "url": "https://www.geeksforgeeks.org", "color": "#FFD45C"},
+    {"name": "HackerRank", "slug": "hackerrank", "url": "https://www.hackerrank.com", "color": "#8FD694"}
+  ],
+  "footer": "Thanks for stopping by \u2014 let's build something that scales.",
+  "about": [
+    ["Hey! Who are you?", "I'm Praveen, a B.Tech AI & Data Science student from Coimbatore who likes turning data into working software."],
+    ["What are you building right now?", "A large language model from the ground up, plus a custom ML library, to really understand how the algorithms work."],
+    ["Anything I should check out?", "VeriDoc 2.0 for SIH 2026: document verification with OCR, Verhoeff checksums and Error Level Analysis."],
+    ["What are you looking for?", "An AI/ML internship where I can ship real things and keep learning. Say hi at tgbpraveen@gmail.com"]
+  ]
+}
